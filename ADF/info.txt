@@ -1,0 +1,6 @@
+selected resource name:		ADLSG2_p
+selected resource type:		pipeline
+factory name:			retailDF1
+factory location:		eastus
+subscription id:		8f0dea16-74dd-4535-87c8-5b15f692f15d
+time of download (UTC):		Fri, 17 Jul 2026 11:25:03 GMT
