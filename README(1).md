@@ -50,10 +50,43 @@ Retail-Sales-Analytics/
 - Sales by Category
 - Top Selling Products
 
-## 👨‍💻 Author
-Rajashekhar Kappa
-Azure Data Engineer
+---
 
-Email: krajashekhar36@gmail.com
-LinkedIn: https://www.linkedin.com/in/rajashekhar-ks
-GitHub: https://github.com/rajashekhar9390
+# 👨‍💻 About the Author
+
+## Rajashekhar Kappa
+
+**Azure Data Engineer**
+
+Specializing in:
+
+- ☁️ Azure Data Factory (ADF)
+- 🔥 Azure Databricks
+- ⚡ PySpark
+- 💾 Azure Data Lake Storage Gen2
+- 📊 Power BI
+- 🗄️ Azure SQL Database
+- 🧱 Delta Lake
+- 🔄 ETL Pipeline Development
+
+---
+
+### 📬 Contact Information
+
+📧 **Email**  
+krajashekhar36@gmail.com
+
+💼 **LinkedIn**  
+https://www.linkedin.com/in/rajashekhar-ks
+
+🐙 **GitHub**  
+https://github.com/rajashekhar9390
+
+📍 **Location**  
+Hyderabad, Telangana, India
+
+---
+
+> *"Turning raw data into meaningful business insights through modern Azure Data Engineering solutions."*
+
+⭐ **If you found this repository helpful, please consider giving it a star!**
